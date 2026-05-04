@@ -83,34 +83,6 @@ GSRA Role Based Arsenal requires:
 
 ---
 
-## Wiki Navigation
-
-Use this wiki to learn how to install, configure, and use GSRA Role Based Arsenal.
-
-Recommended pages:
-
-### Player Guide
-
-Learn how to access the arsenal, select gear, and follow role-based equipment rules.
-
-### Mission Maker Guide
-
-Learn how to place and configure arsenal objects or modules inside Eden Editor.
-
-### Role Configuration
-
-Learn how roles are structured and how equipment pools should be organized.
-
-### Troubleshooting
-
-Find fixes for common setup problems, missing items, and incorrect gear access.
-
-### FAQ
-
-Answers to common questions about how the mod works.
-
----
-
 ## Quick Start
 
 For a basic setup:
