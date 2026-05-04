@@ -1,11 +1,11 @@
 # Introduction
 Below, you can find information and examples on how to define new presets, modules, and some other tricks. This will be explained for all levels of coders so if you know how to set certain things up just skip them.
-
+---
 # Custom Modules
 There are three types of custom modules Dedicated Arsenal Units (DAU), Qualification, and Common.
 The modules themselves are defined in CfgVehicles and the contents are defined in CfgGSRAArsenalDAU, CfgGSRAArsenalQuals, and CfgGSRAArsenalCommon.
 > Note: If you make DAU modules and qualification modules it is best to do per player so each player would have there own slot otherwise it is best to skip the qualification modules and only use the DAU modules.
-
+---
 ## config.ccp Configuration
 
 Like any mod it starts with you CfgPatches you can set this up how you like but make sure you have in required addons "GSRA_Modules"
@@ -21,6 +21,7 @@ class CfgPatches {
     };
 };
 ```
+---
 ## Module Category
 Next setup the category the modules will show up in. You can change the name of these to whatever you may like
 
@@ -47,7 +48,7 @@ class CfgFactionClasses
     };
 };
 ```
-
+---
 ## CfgVehicles
 This is where you define the modules for them to show up in the Eden menu.
 ```
@@ -109,7 +110,7 @@ class CfgVehicles
 	};
 };
 ```
-
+---
 ## Setting up your module contents
 Here is where we define all the class names of units and items and tie those items to a specific module.
 
@@ -158,6 +159,7 @@ class CfgGSRAArsenalDAU
     };
 };
 ```
+---
 ### Qualification Modules
 These modules must be synced to DAU modules to give that role/player the items for that qualification.
 ```
@@ -207,6 +209,7 @@ class CfgGSRAArsenalQuals
     };
 };
 ```
+---
 ### Common Modules
 These are shared items between all roles.
 ```
@@ -249,6 +252,7 @@ class CfgGSRAArsenalCommon
         function = "";
     };
 };
+---
 ```
 ### Script Tip
 Here is a script you can run in the admin console while in game with the kit equipped to get the content of the module faster.
@@ -408,16 +412,17 @@ class Squad_Leader: Default
         function = "";
     };
 ```
+---
 # Advanced Features
 If you are using a system like HEMTT you can use MACROS so your config does not extend 5000 lines.
-
+---
 ## Macro utilities
 ```
 #define _QUOTE(x) #x
 #define QUOTE(x) _QUOTE(x)
 #define CAT(a,b) a##b
 ```
-
+---
 ## DAU Macro
 ```
 #define MACRO_ARS_MEMBER(MEMBER) \
@@ -438,7 +443,7 @@ class CAT(GSRA_Module_DAU_,MEMBER): GSRA_Module_Base \
     }; \
 };
 ```
-
+---
 ## Qual Macro
 ```
 #define MACRO_ARS_QUAL(QUALIFICATION) \
@@ -459,7 +464,7 @@ class CAT(GSRA_Module_Qual_,QUALIFICATION): GSRA_Module_Base\
     };\
 };
 ```
-
+---
 ## Common Macro
 ```
 #define MACRO_ARS_COMMON(COMMON) \
