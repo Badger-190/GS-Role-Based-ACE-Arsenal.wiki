@@ -6,7 +6,7 @@ There are three types of custom modules Dedicated Arsenal Units (DAU), Qualifica
 The modules themselves are defined in CfgVehicles and the contents are defined in CfgGSRAArsenalDAU, CfgGSRAArsenalQuals, and CfgGSRAArsenalCommon.
 > Note: If you make DAU modules and qualification modules it is best to do per player so each player would have there own slot otherwise it is best to skip the qualification modules and only use the DAU modules.
 ---
-## config.ccp Configuration
+### config.ccp Configuration
 
 Like any mod it starts with you CfgPatches you can set this up how you like but make sure you have in required addons "GSRA_Modules"
 ```
@@ -22,7 +22,7 @@ class CfgPatches {
 };
 ```
 ---
-## Module Category
+### Module Category
 Next setup the category the modules will show up in. You can change the name of these to whatever you may like
 
 ```
@@ -49,7 +49,7 @@ class CfgFactionClasses
 };
 ```
 ---
-## CfgVehicles
+### CfgVehicles
 This is where you define the modules for them to show up in the Eden menu.
 ```
 class CfgVehicles
