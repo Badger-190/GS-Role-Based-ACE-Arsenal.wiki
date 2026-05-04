@@ -416,6 +416,7 @@ class Squad_Leader: Default
 ---
 # Advanced Features
 If you are using a system like HEMTT you can use MACROS so your config does not extend 5000 lines.
+
 ---
 ## Macro utilities
 ```
